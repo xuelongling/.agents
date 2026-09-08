@@ -22,6 +22,7 @@
   "support_documents": [
     "README.md",
     "docs/adr/0005-version-agent-infrastructure-separately-from-activation.md",
+    "docs/agents/autonomous-development.md",
     "docs/agents/domain.md",
     "docs/agents/issue-tracker.md",
     "docs/agents/triage-labels.md"

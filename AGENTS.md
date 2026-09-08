@@ -12,6 +12,10 @@ Repository-specific `AGENTS.md` files may add narrower instructions. The nearest
 
 ## Agent skills
 
+### Autonomous development
+
+For implementation, failed-test recovery, tool preparation, contract changes, or permission blockers, read `.agents/docs/agents/autonomous-development.md` from the workspace root. Continue within the approved scope; request only the concrete missing decision or capability. Current conversation restrictions take precedence.
+
 ### Issue tracker
 
 Issues, specs, and wayfinding state use local Markdown under the workspace-level `.scratch/`. See `.agents/docs/agents/issue-tracker.md`.
